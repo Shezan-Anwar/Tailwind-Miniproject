@@ -1,5 +1,5 @@
 import React from 'react'
-import 'remixicon/fonts/remixicon.css' 
+ 
 import LeftText from './LeftText'
 import LeftArror from './LeftArror'
 const LeftContent = () => {
