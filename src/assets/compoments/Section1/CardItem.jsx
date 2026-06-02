@@ -8,8 +8,8 @@ const CardItem = (props) => {
             <div >
             <p className='text-xl leading-normal font- text-white pb-4'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
             <div className='flex justify-between  '>
-                <button className='bg-blue-500 text-white px-7 py-3 rounded-full text-lg font-medium'>{props.tag}</button>
-                <button className='bg-blue-500 text-white p-2 rounded-full px-4 py-3 flex items-center justify-center'><i class="ri-arrow-right-line"></i></button>
+                <button style={{ backgroundColor: props.color }} className='text-white px-7 py-3 rounded-full text-lg font-medium'>{props.tag}</button>
+                <button style={{ backgroundColor: props.color }} className=' text-white p-2 rounded-full px-4 py-3 flex items-center justify-center'><i class="ri-arrow-right-line"></i></button>
             </div>
             </div>
       </div>
